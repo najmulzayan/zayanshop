@@ -1,0 +1,5 @@
+{
+  "name": "Zayan Shop - Premium E-commerce in Bangladesh",
+  "description": "A full-featured e-commerce platform tailored for the Bangladesh market, featuring bKash/Nagad payments, Bengali language support, and a robust admin panel.",
+  "requestFramePermissions": ["geolocation"]
+}
